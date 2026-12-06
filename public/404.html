@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found · Yashwant Yadav</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafaf9; --fg: #1c1917; --muted: #57534e; --faint: #857d77;
+    --accent: #b45309; --stripe: #1c1917;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0c0c0e; --fg: #e7e5e4; --muted: #a8a29e; --faint: #78716c; --accent: #fbbf24; --stripe: #0c0c0e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 var(--sans); }
+  body::before {
+    content: ""; display: block; height: 6px;
+    background: repeating-linear-gradient(-45deg, var(--accent) 0 12px, var(--stripe) 12px 24px);
+  }
+  a { color: inherit; text-decoration-color: var(--faint); text-underline-offset: .2em; }
+  a:hover { color: var(--accent); text-decoration-color: currentColor; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: clamp(3rem, 12vh, 7rem) 1.5rem 2rem; }
+  .code { margin: 0 0 1rem; color: var(--accent); font: 600 .9rem/1.4 var(--mono); }
+  h1 { margin: 0 0 1rem; font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.1; letter-spacing: -.02em; }
+  p { color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="code">404</p>
+  <h1>This page hasn't been built yet.</h1>
+  <p>The site is still a work in progress. <a href="/">Back to the build log →</a></p>
+</main>
+</body>
+</html>
